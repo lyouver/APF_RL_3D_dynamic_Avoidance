@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+APF-PPO-random_start/__pycache__/
+APF-PPO-random_start/runs/
+APF-PPO-random_start/TrainedModel/
+APF-PPO-random_start/data_csv/*.csv
+
